@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - DFK20013</title>
+    <!-- External CSS linked via <link> tag -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Main Header (#main-header from reference CSS) -->
+    <header id="main-header">
+        <h1>Student Profile</h1>
+        <p>DFK20013 Web Design Technology — <span class="highlight">Session II 2026/2027</span></p>
+    </header>
+
+    <!-- Navigation Menu (.nav-menu ul li a from reference CSS) -->
+    <nav class="nav-menu" aria-label="Main Navigation">
+        <ul>
+            <li><a href="#biodata">Biodata</a></li>
+            <li><a href="#lab-schedule">Lab Schedule</a></li>
+            <li><a href="#notes">Notes</a></li>
+        </ul>
+    </nav>
+
+    <!-- Biodata Card -->
+    <section id="biodata" class="card-box">
+        <h2>Student Biodata</h2>
+        <p><strong>Name:</strong> Aiman Hakim bin Razak</p>
+        <p><strong>Registration No.:</strong> 25DDT26F1042</p>
+        <p><strong>Programme:</strong> Diploma in Information Technology (JTMK)</p>
+        <p><strong>Status:</strong> <span class="highlight">Active — CSS3 Lab</span></p>
+    </section>
+
+    <!-- Lab Table Card (styled with tr:nth-child(even) in css/style.css) -->
+    <section id="lab-schedule" class="card-box">
+        <h2>Weekly Lab &amp; Coursework Table</h2>
+        <table class="lab-table">
+            <thead>
+                <tr>
+                    <th>Week</th>
+                    <th>Topic</th>
+                    <th>Deliverable</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Week 1</td>
+                    <td>Web &amp; Internet Fundamentals</td>
+                    <td>Setup &amp; Overview</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Week 2</td>
+                    <td>HTML5 Structure &amp; Profile Page</td>
+                    <td>profil.html</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Week 3</td>
+                    <td>CSS3 Styling, Selectors &amp; Box Model</td>
+                    <td>css/style.css</td>
+                    <td><span class="highlight">In Progress</span></td>
+                </tr>
+                <tr>
+                    <td>Week 4</td>
+                    <td>Layout &amp; Responsive Design</td>
+                    <td>Practice Lab</td>
+                    <td>Upcoming</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Important Reminder Card -->
+    <section id="notes" class="card-box">
+        <h2>Lab Reminders</h2>
+        <p>Keep all presentation rules in <span class="highlight">css/style.css</span> rather than writing inline styles
+            on HTML tags.</p>
+        <p class="text-danger">Reminder: Check file paths (css/style.css) before submitting your lab work.</p>
+    </section>
+
+</body>
+
+</html>

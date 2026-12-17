@@ -1,0 +1,148 @@
+/* 1. Global reset & box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #0b0b0d;
+    /* Deep black background */
+    color: #f3efe6;
+    /* Warm off-white text */
+    padding: 20px;
+}
+
+/* 2. ID selector: unique to the main header */
+#main-header {
+    background: linear-gradient(135deg, #7f1d1d 0%, #141417 65%, #2a1f07 100%);
+    color: #facc15;
+    /* Gold accent heading text */
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+}
+
+#main-header h1 {
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+#main-header p {
+    color: #fde68a;
+    /* Soft gold subtitle */
+}
+
+/* 3. Navigation menu */
+.nav-menu {
+    margin-bottom: 25px;
+}
+
+.nav-menu ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-menu ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #facc15;
+    /* Gold links */
+    background-color: #16161a;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.nav-menu ul li a:hover {
+    background-color: #991b1b;
+    /* Rich crimson hover */
+    border-color: #facc15;
+    color: #ffffff;
+}
+
+/* 4. Reusable card box (CSS Box Model) */
+.card-box {
+    background-color: #141418;
+    /* Dark charcoal/black card */
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-left: 5px solid #d4af37;
+    /* Gold left accent line */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.card-box h2 {
+    color: #facc15;
+    margin-bottom: 12px;
+}
+
+.card-box p {
+    margin-bottom: 8px;
+}
+
+/* 5. Highlight class for lab requirement */
+.highlight {
+    background-color: rgba(212, 175, 55, 0.18);
+    color: #fde047;
+    border-bottom: 1px solid #eab308;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* 6. Danger / warning text */
+.text-danger {
+    color: #f87171;
+    /* Bright readable red on dark background */
+    font-weight: bold;
+}
+
+/* 7. Lab table & alternating rows */
+.lab-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+.lab-table th,
+.lab-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.lab-table thead th {
+    background-color: #7f1d1d;
+    /* Deep red header */
+    color: #fef08a;
+    /* Gold header text */
+    font-weight: 700;
+    border-bottom: 2px solid #d4af37;
+}
+
+.lab-table tbody tr {
+    background-color: #121215;
+    /* Odd rows */
+}
+
+.lab-table tbody tr:nth-child(even) {
+    background-color: #231416;
+    /* Even rows: subtle dark red-black tint */
+}
+
+.lab-table tbody tr:hover {
+    background-color: rgba(212, 175, 55, 0.12);
+}
